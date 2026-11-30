@@ -1,0 +1,66 @@
+/* Paleta corporativa inspirada en Cisco */
+:root {
+  --cisco-blue: #049fd9;
+  --cisco-navy: #0d274d;
+}
+
+.text-cisco-blue {
+  color: var(--cisco-blue) !important;
+}
+
+.text-cisco-navy {
+  color: var(--cisco-navy) !important;
+}
+
+.bg-cisco-navy {
+  background-color: var(--cisco-navy);
+}
+
+/* Jumbotron con card-img-overlay */
+.hero-card {
+  min-height: 420px;
+  overflow: hidden;
+}
+
+.hero-img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  background: linear-gradient(90deg, rgba(13, 39, 77, 0.9) 0%, rgba(13, 39, 77, 0.45) 100%);
+}
+
+/* Feedback visual en las imágenes con collapse */
+.collapse-trigger img {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.collapse-trigger:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(13, 39, 77, 0.2) !important;
+}
+
+/* =========================================================
+   EFECTO SCROLLFADE (Punto extra)
+========================================================= */
+.scrollFade {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.scrollFade--hidden {
+  opacity: 0;
+  transform: translateY(24px);
+  pointer-events: none;
+}
+
+.scrollFade--visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: all;
+}
+
+.scrollFade--animate {
+  transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+}

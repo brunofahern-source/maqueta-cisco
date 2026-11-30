@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maqueta Cisco - Bootstrap 5 Grid</title>
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       FILA 1: CABECERA (3 columnas: Menú, Logo, Herramientas)
+  ========================================================== -->
+  <header class="sticky-top bg-white border-bottom shadow-sm">
+    <nav class="navbar navbar-expand-lg py-2">
+      <div class="container">
+        <div class="row w-100 align-items-center g-0">
+          
+          <!-- Columna 1: Menú -->
+          <div class="col-4 col-lg-5 d-flex align-items-center">
+            <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-label="Abrir menú">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="menuPrincipal" aria-labelledby="menuPrincipalLabel">
+              <div class="offcanvas-header">
+                <h5 class="offcanvas-title fw-bold text-cisco-navy" id="menuPrincipalLabel">Menú Cisco</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+              </div>
+              <div class="offcanvas-body">
+                <ul class="navbar-nav gap-lg-3">
+                  <li class="nav-item"><a class="nav-link fw-semibold" href="#soluciones">Productos</a></li>
+                  <li class="nav-item"><a class="nav-link fw-semibold" href="#banner-completo">Soluciones</a></li>
+                  <li class="nav-item"><a class="nav-link fw-semibold" href="#galeria-collapse">Soporte</a></li>
+                  <li class="nav-item"><a class="nav-link fw-semibold" href="#footer-redes">Aprender</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna 2: Logo -->
+          <div class="col-4 col-lg-2 text-center">
+            <a class="navbar-brand fw-bold fs-4 m-0 text-cisco-blue" href="#">
+              <i class="bi bi-soundwave me-1"></i>CISCO
+            </a>
+          </div>
+
+          <!-- Columna 3: Herramientas -->
+          <div class="col-4 col-lg-5 d-flex justify-content-end align-items-center gap-3">
+            <a href="#" class="text-dark text-decoration-none" title="Buscar" aria-label="Buscar">
+              <i class="bi bi-search fs-5"></i>
+            </a>
+            <a href="#" class="text-dark text-decoration-none d-none d-sm-inline" title="Idioma" aria-label="Idioma">
+              <i class="bi bi-globe fs-5"></i>
+            </a>
+            <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-3 d-none d-md-inline-block">
+              Iniciar sesión
+            </a>
+            <a href="#" class="text-dark text-decoration-none d-md-none" title="Cuenta" aria-label="Cuenta">
+              <i class="bi bi-person-circle fs-5"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         FILA 2: JUMBOTRON Y MENÚ (1 columna con card-img-overlay)
+         Nota: Sin loading="lazy" por ser el elemento principal visible (LCP)
+    ========================================================== -->
+    <section class="container-fluid px-0">
+      <div class="row g-0">
+        <div class="col-12">
+          <div class="card text-bg-dark border-0 rounded-0 hero-card">
+            <img src="https://placehold.co/1600x600/0d274d/049fd9?text=Infraestructura+Cisco+con+IA"
+                 class="card-img rounded-0 hero-img"
+                 alt="Banner principal Cisco">
+            <div class="card-img-overlay d-flex flex-column justify-content-center hero-overlay">
+              <div class="container">
+                <div class="col-12 col-lg-7">
+                  <span class="badge bg-info text-dark mb-2">Innovación en Red</span>
+                  <h1 class="display-5 fw-bold">Conectando el futuro de forma segura</h1>
+                  <p class="lead my-3">
+                    Descubre cómo las redes impulsadas por inteligencia artificial protegen, simplifican y escalan tu organización.
+                  </p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="#soluciones" class="btn btn-info text-dark fw-semibold rounded-pill px-4">Explorar soluciones</a>
+                    <a href="#galeria-collapse" class="btn btn-outline-light rounded-pill px-4">Ver casos de éxito</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Menú rápido integrado bajo el Jumbotron -->
+          <div class="bg-light border-bottom py-3">
+            <div class="container">
+              <ul class="nav justify-content-center gap-3 gap-md-5 small fw-semibold">
+                <li class="nav-item"><a class="nav-link text-dark p-0" href="#"><i class="bi bi-download text-cisco-blue me-1"></i> Descargas</a></li>
+                <li class="nav-item"><a class="nav-link text-dark p-0" href="#"><i class="bi bi-award text-cisco-blue me-1"></i> Certificaciones</a></li>
+                <li class="nav-item"><a class="nav-link text-dark p-0" href="#"><i class="bi bi-shield-check text-cisco-blue me-1"></i> Seguridad</a></li>
+                <li class="nav-item"><a class="nav-link text-dark p-0" href="#"><i class="bi bi-people text-cisco-blue me-1"></i> Comunidad</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FILAS 3 a 6: DAMERO DE 2 COLUMNAS (4 filas alternas)
+         En pantalla pequeña: 1 columna (col-12)
+         En pantalla mediana/grande: 2 columnas (col-md-6)
+    ========================================================== -->
+    <section id="soluciones" class="container my-5">
+
+      <!-- Damero 1: Card izquierda / Imagen derecha -->
+      <div class="row align-items-center g-4 py-4">
+        <div class="col-12 col-md-6">
+          <div class="card border-0 shadow-sm h-100 p-3">
+            <div class="card-body">
+              <h2 class="card-title h3 fw-bold text-cisco-navy">Redes preparadas para la IA</h2>
+              <p class="card-text text-muted my-3">
+                Moderniza tu centro de datos y red campus con telemetría avanzada, automatización en la nube y rendimiento de baja latencia.
+              </p>
+              <a href="#" class="btn btn-outline-primary rounded-pill">Más información</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <img src="https://placehold.co/800x500/049fd9/ffffff?text=Esquema+Red+IA"
+               class="img-fluid rounded shadow-sm w-100 scrollFade"
+               alt="Esquema de redes preparadas para IA"
+               loading="lazy">
+        </div>
+      </div>
+
+      <!-- Damero 2: Imagen izquierda / Card derecha -->
+      <div class="row align-items-center g-4 py-4">
+        <div class="col-12 col-md-6 order-2 order-md-1">
+          <img src="https://placehold.co/800x500/1b365d/ffffff?text=Esquema+Ciberseguridad"
+               class="img-fluid rounded shadow-sm w-100 scrollFade"
+               alt="Esquema de ciberseguridad Zero Trust"
+               loading="lazy">
+        </div>
+        <div class="col-12 col-md-6 order-1 order-md-2">
+          <div class="card border-0 shadow-sm h-100 p-3">
+            <div class="card-body">
+              <h2 class="card-title h3 fw-bold text-cisco-navy">Ciberseguridad Zero Trust</h2>
+              <p class="card-text text-muted my-3">
+                Protege usuarios, dispositivos y aplicaciones en cualquier lugar mediante verificación continua y respuesta automatizada ante amenazas.
+              </p>
+              <a href="#" class="btn btn-outline-primary rounded-pill">Descubrir Security Cloud</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Damero 3: Card izquierda / Imagen derecha -->
+      <div class="row align-items-center g-4 py-4">
+        <div class="col-12 col-md-6">
+          <div class="card border-0 shadow-sm h-100 p-3">
+            <div class="card-body">
+              <h2 class="card-title h3 fw-bold text-cisco-navy">Trabajo híbrido sin fricciones</h2>
+              <p class="card-text text-muted my-3">
+                Colabora desde la oficina o en remoto con audio inteligente, videoconferencia en alta definición y gestión centralizada de salas.
+              </p>
+              <a href="#" class="btn btn-outline-primary rounded-pill">Conocer Webex</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <img src="https://placehold.co/800x500/005073/ffffff?text=Esquema+Trabajo+Hibrido"
+               class="img-fluid rounded shadow-sm w-100 scrollFade"
+               alt="Esquema de colaboración híbrida"
+               loading="lazy">
+        </div>
+      </div>
+
+      <!-- Damero 4: Imagen izquierda / Card derecha -->
+      <div class="row align-items-center g-4 py-4">
+        <div class="col-12 col-md-6 order-2 order-md-1">
+          <img src="https://placehold.co/800x500/0d274d/6cc04a?text=Esquema+Observabilidad"
+               class="img-fluid rounded shadow-sm w-100 scrollFade"
+               alt="Esquema de observabilidad Full-Stack"
+               loading="lazy">
+        </div>
+        <div class="col-12 col-md-6 order-1 order-md-2">
+          <div class="card border-0 shadow-sm h-100 p-3">
+            <div class="card-body">
+              <h2 class="card-title h3 fw-bold text-cisco-navy">Observabilidad Full-Stack</h2>
+              <p class="card-text text-muted my-3">
+                Obtén visibilidad en tiempo real desde la red hasta el código de tus aplicaciones para resolver incidencias antes de que afecten al negocio.
+              </p>
+              <a href="#" class="btn btn-outline-primary rounded-pill">Ver plataforma</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================================
+         FILA DE ANCHO COMPLETO (Resumida en 1 fila a cualquier resolución)
+    ========================================================== -->
+    <section id="banner-completo" class="container-fluid bg-cisco-navy text-white py-5 my-5">
+      <div class="row">
+        <div class="col-12 text-center px-3">
+          <div class="container">
+            <h2 class="fw-bold mb-3">Cisco Live: el evento global de tecnología y redes</h2>
+            <p class="lead mx-auto mb-4" style="max-width: 720px;">
+              Accede a sesiones técnicas, laboratorios prácticos y ponencias sobre el futuro de la infraestructura digital.
+            </p>
+            <a href="#" class="btn btn-info text-dark fw-semibold rounded-pill px-4">Registrarse gratis</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PENÚLTIMA FILA: 4 IMÁGENES CON COLLAPSE
+         1 columna en móvil (col-12) y 4 columnas en escritorio (col-md-3)
+    ========================================================== -->
+    <section id="galeria-collapse" class="container my-5">
+      <h2 class="text-center fw-bold text-cisco-navy mb-2">Tecnologías destacadas</h2>
+      <p class="text-center text-muted mb-4">Haz clic en cualquier imagen para desplegar los detalles técnicos.</p>
+
+      <div class="row g-4">
+        <!-- Item 1 -->
+        <div class="col-12 col-md-3">
+          <a class="d-block text-decoration-none collapse-trigger"
+             data-bs-toggle="collapse"
+             href="#collapseTech1"
+             role="button"
+             aria-expanded="false"
+             aria-controls="collapseTech1">
+            <img src="https://placehold.co/600x400/049fd9/ffffff?text=Cisco+Meraki"
+                 class="img-fluid rounded shadow-sm w-100 scrollFade"
+                 alt="Cisco Meraki"
+                 loading="lazy">
+            <p class="fw-semibold text-center text-cisco-navy mt-2 mb-0">
+              Meraki Cloud <i class="bi bi-chevron-down small"></i>
+            </p>
+          </a>
+          <div class="collapse mt-2" id="collapseTech1">
+            <div class="card card-body small bg-light border-0">
+              Gestión 100% en la nube para Wi-Fi, switching, seguridad y cámaras inteligentes desde un único panel.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-12 col-md-3">
+          <a class="d-block text-decoration-none collapse-trigger"
+             data-bs-toggle="collapse"
+             href="#collapseTech2"
+             role="button"
+             aria-expanded="false"
+             aria-controls="collapseTech2">
+            <img src="https://placehold.co/600x400/005073/ffffff?text=Catalyst+9000"
+                 class="img-fluid rounded shadow-sm w-100 scrollFade"
+                 alt="Cisco Catalyst 9000"
+                 loading="lazy">
+            <p class="fw-semibold text-center text-cisco-navy mt-2 mb-0">
+              Catalyst 9000 <i class="bi bi-chevron-down small"></i>
+            </p>
+          </a>
+          <div class="collapse mt-2" id="collapseTech2">
+            <div class="card card-body small bg-light border-0">
+              Switches diseñados para redes basadas en intención con cifrado de hardware y alta disponibilidad.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-12 col-md-3">
+          <a class="d-block text-decoration-none collapse-trigger"
+             data-bs-toggle="collapse"
+             href="#collapseTech3"
+             role="button"
+             aria-expanded="false"
+             aria-controls="collapseTech3">
+            <img src="https://placehold.co/600x400/1b365d/ffffff?text=Cisco+Umbrella"
+                 class="img-fluid rounded shadow-sm w-100 scrollFade"
+                 alt="Cisco Umbrella"
+                 loading="lazy">
+            <p class="fw-semibold text-center text-cisco-navy mt-2 mb-0">
+              Cisco Umbrella <i class="bi bi-chevron-down small"></i>
+            </p>
+          </a>
+          <div class="collapse mt-2" id="collapseTech3">
+            <div class="card card-body small bg-light border-0">
+              Seguridad en la capa DNS y firewall en la nube para bloquear malware y phishing antes de la conexión.
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-12 col-md-3">
+          <a class="d-block text-decoration-none collapse-trigger"
+             data-bs-toggle="collapse"
+             href="#collapseTech4"
+             role="button"
+             aria-expanded="false"
+             aria-controls="collapseTech4">
+            <img src="https://placehold.co/600x400/0d274d/ffffff?text=Networking+Academy"
+                 class="img-fluid rounded shadow-sm w-100 scrollFade"
+                 alt="Cisco Networking Academy"
+                 loading="lazy">
+            <p class="fw-semibold text-center text-cisco-navy mt-2 mb-0">
+              NetAcad <i class="bi bi-chevron-down small"></i>
+            </p>
+          </a>
+          <div class="collapse mt-2" id="collapseTech4">
+            <div class="card card-body small bg-light border-0">
+              Programa educativo global en redes, ciberseguridad, Python e IoT con simuladores como Packet Tracer.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       ÚLTIMA FILA: FOOTER Y REDES SOCIALES
+       Escritorio (md+): Fila horizontal con enlaces e iconos
+       Móvil (<md): Comportamiento como Accordion de Bootstrap
+  ========================================================== -->
+  <footer id="footer-redes" class="bg-light border-top pt-4 pb-3 mt-5">
+    <div class="container">
+
+      <!-- Versión Escritorio (oculta en móvil) -->
+      <div class="row align-items-center d-none d-md-flex pb-3 border-bottom">
+        <div class="col-md-4">
+          <h6 class="fw-bold text-cisco-navy">Acerca de Cisco</h6>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="#" class="text-muted text-decoration-none">Empresa y empleo</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Responsabilidad social</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold text-cisco-navy">Recursos</h6>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="#" class="text-muted text-decoration-none">Documentación técnica</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Privacidad y cookies</a></li>
+            <li><a href="#" class="text-muted text-decoration-none">Mapa del sitio</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <h6 class="fw-bold text-cisco-navy">Síguenos</h6>
+          <div class="d-flex justify-content-md-end gap-3 fs-4">
+            <a href="#" class="text-cisco-navy" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-cisco-navy" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-cisco-navy" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-cisco-navy" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="text-cisco-navy" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Versión Pantalla Pequeña: Accordion -->
+      <div class="accordion accordion-flush d-md-none mb-3" id="footerAccordion">
+        <!-- Redes sociales en acordeón -->
+        <div class="accordion-item bg-transparent">
+          <h2 class="accordion-header" id="headingSocial">
+            <button class="accordion-button collapsed bg-transparent fw-bold text-cisco-navy" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSocial" aria-expanded="false" aria-controls="collapseSocial">
+              Redes sociales
+            </button>
+          </h2>
+          <div id="collapseSocial" class="accordion-collapse collapse" aria-labelledby="headingSocial" data-bs-parent="#footerAccordion">
+            <div class="accordion-body d-flex justify-content-around fs-3">
+              <a href="#" class="text-cisco-navy" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="text-cisco-navy" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="text-cisco-navy" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" class="text-cisco-navy" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#" class="text-cisco-navy" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enlaces corporativos en acordeón -->
+        <div class="accordion-item bg-transparent">
+          <h2 class="accordion-header" id="headingEmpresa">
+            <button class="accordion-button collapsed bg-transparent fw-bold text-cisco-navy" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEmpresa" aria-expanded="false" aria-controls="collapseEmpresa">
+              Acerca de Cisco
+            </button>
+          </h2>
+          <div id="collapseEmpresa" class="accordion-collapse collapse" aria-labelledby="headingEmpresa" data-bs-parent="#footerAccordion">
+            <div class="accordion-body">
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-1"><a href="#" class="text-muted text-decoration-none">Empresa y empleo</a></li>
+                <li class="mb-1"><a href="#" class="text-muted text-decoration-none">Responsabilidad social</a></li>
+                <li><a href="#" class="text-muted text-decoration-none">Contacto</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row pt-3">
+        <div class="col-12 text-center small text-muted">
+          &copy; 2026 Maqueta académica inspirada en Cisco Systems — Realizada con Bootstrap 5.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle (incluye Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Efecto ScrollFade -->
+  <script src="js/scrollfade.js"></script>
+</body>
+</html>
